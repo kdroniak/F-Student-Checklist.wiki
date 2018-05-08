@@ -4,5 +4,4 @@ INCOMPLETE
 
 2. Move parorntreg directly below stuorntreg
 
-COMPLETE 
-- red font in parorntreg
+3. RED font: Please do not list your student's name here.
